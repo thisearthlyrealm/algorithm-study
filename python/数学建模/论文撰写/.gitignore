@@ -1,0 +1,19 @@
+# LaTeX 编译产物
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+
+# PDF（只跟踪源码，不跟踪编译结果）
+*.pdf
+
+# 系统文件
+.DS_Store
+Thumbs.db

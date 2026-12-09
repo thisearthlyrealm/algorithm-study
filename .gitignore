@@ -142,6 +142,11 @@ htmlcov/
 # Windows thumbnail cache files
 Thumbs.db
 
+# Large media
+*.mp4
+*.avi
+*.mkv
+
 # Folder config file
 [Dd]esktop.ini
 
